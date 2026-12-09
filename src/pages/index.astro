@@ -37,7 +37,7 @@ const faqs = [
   { q: 'Can supervisors and supervisees both use it?', a: 'Yes. Either can log sessions, and agreements can be signed by email without an account.' },
   { q: 'Do I have to use it only for CPD?', a: 'No. Many people use the meeting minutes and notes every week for team meetings, case reviews and training, and keep their CPD record alongside them.' },
   { q: 'Can my team or clinic use it?', a: 'Yes. Team pricing starts at €44.99 per user per year, with one invoice. See the Teams page for details and the team pricing PDF.' },
-  { q: 'Do I get anything for recommending myCPD?', a: "Yes. Share your invite link from your dashboard. Each time a colleague joins with it and buys a plan, we add one free month to your subscription, with no limit. Free trials don't count until they subscribe." },
+  { q: 'Do I get anything for recommending myCPD?', a: "Yes. Every subscriber has a personal referral code on their \"Invite a colleague\" page. A colleague who uses it gets 10% off their first payment, and you get 10% off a renewal for each colleague who subscribes, with no limit. Free trials don't count until they subscribe." },
   { q: 'Where is my data stored?', a: 'Your data is encrypted and handled in line with GDPR. You can download or delete your data at any time from your profile.' },
 ];
 
@@ -284,6 +284,7 @@ const jsonLd = [
             <a href={links.startTrial} class="btn-yellow">Start free trial</a>
             <p class="text-[13px] text-[#A1A1AA]" data-plan-note>14 days free, then €49.99 a year</p>
           </div>
+          <p class="mt-5 border-t border-white/10 pt-4 text-[13.5px] text-[#D4D4D8]">Got a code from a colleague? Enter it at checkout for <b class="text-brand-yellow">10% off your first payment</b>.</p>
         </div>
 
         <div class="rounded-[20px] bg-[#0F766E] p-7 text-white sm:p-8">
@@ -311,12 +312,19 @@ const jsonLd = [
         </div>
       </div>
 
-      <div id="invite" class="mt-10 flex scroll-mt-24 flex-col gap-5 rounded-[18px] border-2 border-[#FFD000] bg-[#FFFBEB] p-6 md:flex-row md:items-center md:justify-between md:p-8">
-        <div class="max-w-[620px]">
-          <h3 class="text-[22px] font-bold leading-snug text-[#111]">Invite a colleague, get a month free</h3>
-          <p class="mt-2 text-[15px] leading-relaxed text-[#3F3F46]">When a colleague joins with your invite link and buys a plan, we add one free month to your subscription. There's no limit, so five colleagues means five free months. Your invite link is on your dashboard once you're subscribed.</p>
+      <div id="invite" class="mt-10 scroll-mt-24 rounded-[18px] border-2 border-[#FFD000] bg-[#FFFBEB] p-6 md:p-8">
+        <div class="flex flex-col gap-5 md:flex-row md:items-center md:justify-between">
+          <div class="max-w-[620px]">
+            <h3 class="text-[22px] font-bold leading-snug text-[#111]">Give 10%, get 10%</h3>
+            <p class="mt-2 text-[15px] leading-relaxed text-[#3F3F46]">Share your referral code with a colleague. They get <b>10% off their first payment</b>, and you get <b>10% off a renewal</b> for every colleague who subscribes. There's no limit: five colleagues means 10% off five renewals.</p>
+          </div>
+          <a href={links.invite} class="btn-black whitespace-nowrap self-start md:self-auto">Get your referral code</a>
         </div>
-        <a href={links.invite} class="btn-black whitespace-nowrap self-start md:self-auto">Get your invite link</a>
+        <ol class="mt-6 grid gap-3 text-[14px] text-[#3F3F46] sm:grid-cols-3">
+          <li class="flex gap-3"><span class="grid h-7 w-7 shrink-0 place-items-center rounded-md bg-[#FFD000] font-bold text-[#111]">1</span>Share your code from the "Invite a colleague" page.</li>
+          <li class="flex gap-3"><span class="grid h-7 w-7 shrink-0 place-items-center rounded-md bg-[#FFD000] font-bold text-[#111]">2</span>Your colleague subscribes and saves 10% on their first payment.</li>
+          <li class="flex gap-3"><span class="grid h-7 w-7 shrink-0 place-items-center rounded-md bg-[#FFD000] font-bold text-[#111]">3</span>You save 10% on a renewal, one for each colleague.</li>
+        </ol>
       </div>
     </div>
   </section>
