@@ -12,6 +12,13 @@ status: published
 <style>
 .fig{margin:28px 0}
 .fig img{width:100%;max-width:560px;height:auto;display:block;margin:0 auto;border-radius:14px}
+.books{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:20px 0}
+.book{display:flex;flex-direction:column;border:1px solid #dfe5ec;border-radius:14px;padding:14px;text-decoration:none!important;color:inherit;background:#f7f9fb}
+.book img{width:100%;max-width:150px;height:auto;margin:0 auto 10px;display:block;border-radius:6px;box-shadow:0 4px 12px rgba(0,0,0,.12)}
+.book b{font-size:15px;line-height:1.3;margin-bottom:6px}
+.book span{font-size:14px;line-height:1.45;color:#5b6b7c;flex:1}
+.book em{font-style:normal;font-weight:700;font-size:14px;margin-top:10px;color:#13233f}
+@media (max-width:620px){.books{grid-template-columns:1fr}.book{flex-direction:column}}
 </style>
 
 If you are registered with CORU, a **CORU CPD** audit is a question of when, not if. CORU's latest annual report gives the clearest picture yet of how many registrants are called, how many pass, and who is next. Here is what the numbers mean for you.
@@ -71,6 +78,18 @@ For a step-by-step guide to what happens when you are called, read our [CORU CPD
 myCPD.ie is a CPD tracker built for Irish regulated professionals. Log activities as they happen, write reflections with AI help or by voice, store your evidence in one place, and download an audit-ready report when CORU calls.
 
 **[Start your 14-day free trial at mycpd.ie](https://mycpd.ie)**
+
+## Prefer to keep your CPD records on paper?
+
+Newbee Publication, part of the same Newbee Hub family as myCPD, publishes printed record books that follow the same habits CORU looks for: log the learning, reflect on it, and plan what comes next.
+
+<div class="books">
+<a class="book" href="https://www.amazon.com/dp/B08DC1P5MD" target="_blank" rel="noopener"><img src="https://www.newbeepublication.com/professional/assets/cpd-logbook-professionals-cover.png" alt="CPD Logbook for Professionals book cover" loading="lazy"><b>CPD Logbook for Professionals</b><span>Record learning activities, reflections, evidence, development goals and progress.</span><em>View on Amazon ↗</em></a>
+<a class="book" href="https://www.amazon.com/dp/B08C7G2FPT" target="_blank" rel="noopener"><img src="https://www.newbeepublication.com/professional/assets/reflective-practice-journal-cover.png" alt="Reflective Practice Journal book cover" loading="lazy"><b>Reflective Practice Journal</b><span>Capture professional reflection, workplace learning, feedback and action plans.</span><em>View on Amazon ↗</em></a>
+<a class="book" href="https://www.amazon.com/dp/B08BDZ5K4Q" target="_blank" rel="noopener"><img src="https://www.newbeepublication.com/professional/assets/supervision-record-book-professionals-cover.png" alt="Supervision Record Book for Professionals book cover" loading="lazy"><b>Supervision Record Book for Professionals</b><span>Document supervision sessions, discussion points, reflections and agreed actions.</span><em>View on Amazon ↗</em></a>
+</div>
+
+You can browse the full range on the [Newbee Professional Hub](https://www.newbeepublication.com/professional/).
 
 ---
 
