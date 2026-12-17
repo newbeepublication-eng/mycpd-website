@@ -9,6 +9,14 @@ import { getAllPosts } from '../lib/posts.js';
 const settings = await getSettings();
 const videoUrl = settings?.demo_video_url || null;
 const testimonials = (await getTestimonials()).slice(0, 2);
+// Short version of the first real review, shown under the trial button (social proof on the first screen)
+const shorten = (txt, max = 130) => {
+  const c = (txt || '').trim().replace(/\s+/g, ' ');
+  if (c.length <= max) return c;
+  const cut = c.slice(0, max);
+  return cut.slice(0, cut.lastIndexOf(' ')).replace(/[,;:.\s]+$/, '') + '…';
+};
+const heroReview = testimonials[0] ? { ...testimonials[0], short: shorten(testimonials[0].comment) } : null;
 const latestPosts = (await getAllPosts()).slice(0, 3);
 
 const features = [
@@ -72,8 +80,11 @@ const jsonLd = [
     <div class="wrap grid items-center gap-12 lg:grid-cols-[1.02fr_1fr] lg:gap-14">
       <div>
         <h1 class="mb-5 text-[36px] font-bold leading-[1.08] tracking-[-0.02em] md:text-[54px]">Ready for your CPD audit, any day of the year</h1>
+        <p class="mb-3 max-w-[520px] text-[17px] font-semibold leading-snug text-ink md:text-lg">
+          Your CPD tracker for physios, OTs, SLTs, social workers, social care workers, nurses and midwives.
+        </p>
         <p class="mb-7 max-w-[520px] text-[17px] leading-relaxed text-[#52525B] md:text-lg">
-          Record every course, workshop and supervision session, keep your meeting minutes and notes, and export a complete CPD record the moment you're asked for it. All in one place for your professional journey.
+          Log every course and supervision session, plan ahead with the CPD calendar and reminders, share meeting minutes, and export a complete CPD record the moment you're asked for it.
         </p>
         <div class="flex flex-col gap-3 sm:flex-row sm:flex-wrap">
           <a href={links.startTrial} class="btn-yellow">Start your free 14-day trial</a>
@@ -85,8 +96,21 @@ const jsonLd = [
           )}
         </div>
         <p class="mt-3.5 text-[13px] text-[#71717A]">No card needed. Then €49.99 a year, or €5.99 a month.</p>
-        <p class="mt-8 max-w-[520px] border-t border-[#E4E4E7] pt-5 text-[13px] leading-relaxed text-[#52525B]">
-          Built around the CPD requirements of <b class="font-semibold text-ink">CORU</b>, <b class="font-semibold text-ink">NMBI</b>, <b class="font-semibold text-ink">HCPC</b> and <b class="font-semibold text-ink">NMC</b>, for physios, OTs, SLTs, social workers, social care workers, nurses and midwives.
+        {heroReview && (
+          <figure class="mt-6 max-w-[520px] rounded-xl border border-[#E4E4E7] bg-[#FAFAFA] px-4 py-3">
+            {heroReview.rating ? (
+              <div class="mb-1.5 flex gap-0.5 text-[#E6B800]" role="img" aria-label={`${heroReview.rating} out of 5`}>
+                {Array.from({ length: 5 }, (_, s) => (
+                  <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill={s < heroReview.rating ? 'currentColor' : 'none'} stroke={s < heroReview.rating ? 'currentColor' : '#D4D4D8'} stroke-width="2"><path d="M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.3 6.5 20.2l1-6.2L3 9.6l6.2-.9z" /></svg>
+                ))}
+              </div>
+            ) : null}
+            <blockquote class="text-[14.5px] leading-snug text-ink">“{heroReview.short}”</blockquote>
+            <figcaption class="mt-1 text-[12.5px] text-[#71717A]">{heroReview.author_name}{heroReview.profession ? `, ${heroReview.profession}` : ''}</figcaption>
+          </figure>
+        )}
+        <p class="mt-6 max-w-[520px] border-t border-[#E4E4E7] pt-5 text-[13px] leading-relaxed text-[#52525B]">
+          Built around the CPD requirements of <b class="font-semibold text-ink">CORU</b>, <b class="font-semibold text-ink">NMBI</b>, <b class="font-semibold text-ink">HCPC</b> and <b class="font-semibold text-ink">NMC</b>.
         </p>
       </div>
       <ProductPreview />

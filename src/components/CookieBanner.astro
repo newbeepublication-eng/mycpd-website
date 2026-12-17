@@ -2,13 +2,14 @@
 ---
 <div id="cookie-banner" hidden role="region" aria-label="Cookie choices"
   class="fixed inset-x-0 bottom-0 z-[60] border-t-4 border-brand-teal bg-white pb-[env(safe-area-inset-bottom)] text-ink shadow-[0_-10px_30px_rgba(0,0,0,0.15)]">
-  <div class="wrap flex flex-col gap-3 py-4 md:flex-row md:items-center md:justify-between">
-    <p class="max-w-2xl text-sm leading-relaxed text-[#3F3F46]">
-      We use strictly necessary cookies to run this site. With your permission we'd also like to use analytics cookies to see how the site is used. <a href="/privacy#cookies" class="font-medium underline">Privacy policy</a>
+  <div class="wrap flex flex-col gap-2 py-2.5 md:flex-row md:items-center md:justify-between md:gap-3 md:py-4">
+    <p class="max-w-2xl text-[13px] leading-snug text-[#3F3F46] md:text-sm md:leading-relaxed">
+      <span class="md:hidden">We use necessary cookies, plus analytics cookies if you agree. <a href="/privacy#cookies" class="font-medium underline">Privacy</a></span>
+      <span class="hidden md:inline">We use strictly necessary cookies to run this site. With your permission we'd also like to use analytics cookies to see how the site is used. <a href="/privacy#cookies" class="font-medium underline">Privacy policy</a></span>
     </p>
     <div class="flex flex-none gap-2">
-      <button type="button" data-choice="necessary" class="rounded-lg border border-[#D4D4D8] px-4 py-2 text-sm font-semibold hover:bg-[#F4F4F5]">Necessary only</button>
-      <button type="button" data-choice="all" class="rounded-lg bg-ink px-4 py-2 text-sm font-semibold text-white hover:bg-[#27272A]">Accept all</button>
+      <button type="button" data-choice="necessary" class="flex-1 rounded-lg border border-[#D4D4D8] px-4 py-1.5 text-sm font-semibold hover:bg-[#F4F4F5] md:flex-none md:py-2">Necessary only</button>
+      <button type="button" data-choice="all" class="flex-1 rounded-lg bg-ink px-4 py-1.5 text-sm font-semibold text-white hover:bg-[#27272A] md:flex-none md:py-2">Accept all</button>
     </div>
   </div>
 </div>
