@@ -19,7 +19,7 @@ You are responsible for all activity that occurs under your account. You must:
 
 - Keep your account information accurate and up to date.
 - Not share your account with others.
-- Notify us immediately of any unauthorised use at [info@newbeepublication.com](mailto:info@newbeepublication.com).
+- Notify us immediately of any unauthorised use at [support@mycpd.ie](mailto:support@mycpd.ie).
 
 Each subscription covers a single named individual. Accounts are non-transferable.
 
@@ -40,7 +40,7 @@ After 14 days, refunds are granted at our discretion in cases of:
 - Technical failure that prevented you from using the service.
 - Billing errors or duplicate charges.
 
-Refund requests should be sent to [info@newbeepublication.com](mailto:info@newbeepublication.com) with your account email and reason.
+Refund requests should be sent to [support@mycpd.ie](mailto:support@mycpd.ie) with your account email and reason.
 
 Refunds are not provided for partial subscription periods after the 14-day window unless required by Irish consumer law.
 
@@ -75,4 +75,4 @@ You may delete your account at any time via your Profile page in the app. Your d
 
 These Terms are governed by the laws of Ireland. Any dispute shall be subject to the exclusive jurisdiction of the Irish courts, without prejudice to your rights as a consumer under EU law.
 
-For any questions about these Terms, contact us at [info@newbeepublication.com](mailto:info@newbeepublication.com).
+For any questions about these Terms, contact us at [support@mycpd.ie](mailto:support@mycpd.ie).

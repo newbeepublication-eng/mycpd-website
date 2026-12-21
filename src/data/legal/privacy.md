@@ -83,7 +83,7 @@ You can change your cookie preferences at any time by clearing your browser's lo
 
 For any privacy questions, data access or erasure requests, or to exercise your GDPR rights, contact our Data Controller:
 
-**Email:** [info@newbeepublication.com](mailto:info@newbeepublication.com)
+**Email:** [support@mycpd.ie](mailto:support@mycpd.ie)
 
 **Company:** Newbee Publication
 

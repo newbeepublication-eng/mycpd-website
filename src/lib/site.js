@@ -12,4 +12,4 @@ export const links = {
   invite: `${APP_URL}/Referrals`,
 };
 
-export const CONTACT_EMAIL = 'info@newbeepublication.com';
+export const CONTACT_EMAIL = 'support@mycpd.ie';

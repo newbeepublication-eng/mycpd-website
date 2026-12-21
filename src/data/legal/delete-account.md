@@ -16,11 +16,11 @@ You can delete individual items yourself at any time, without deleting your acco
 - **Notes and meeting minutes:** open the note or minutes and choose **Delete**.
 - **Uploaded files:** remove the file from the entry it belongs to.
 
-Deleted items are removed from your account straight away. To ask us to delete a specific type of data for you, email **info@newbeepublication.com**.
+Deleted items are removed from your account straight away. To ask us to delete a specific type of data for you, email **support@mycpd.ie**.
 
 ## Ask us to delete your account {#by-email}
 
-If you can't sign in, email **info@newbeepublication.com** from the email address on your account, with the subject **"Delete my myCPD account"**. We will confirm and complete the deletion within 30 days, as required by GDPR.
+If you can't sign in, email **support@mycpd.ie** from the email address on your account, with the subject **"Delete my myCPD account"**. We will confirm and complete the deletion within 30 days, as required by GDPR.
 
 ## What is deleted {#deleted}
 
