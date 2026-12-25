@@ -3,6 +3,9 @@ interface Props { dark?: boolean }
 const { dark = true } = Astro.props;
 ---
 <span class="flex items-center gap-2.5">
-  <img src="/icon.png" alt="" width="36" height="36" class="h-9 w-9 rounded-[10px]" />
+  <picture>
+    <source srcset="/icon.png" media="(prefers-reduced-motion: reduce)" />
+    <img src="/logo-animated.webp" alt="" width="36" height="36" class="h-9 w-9 rounded-[10px]" />
+  </picture>
   <span class={`text-xl font-bold ${dark ? 'text-white' : 'text-ink'}`}><span class="font-medium opacity-85">my</span>CPD</span>
 </span>
